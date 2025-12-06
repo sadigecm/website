@@ -1,0 +1,37 @@
+        h1 {
+            color: purple;
+            text-align: center;
+        }  
+
+        p{
+            font-size: 20px;
+            text-align: center;
+        }
+        a{
+            margin: 20px;
+            font-size: 25px;
+            text-decoration: none;
+            color: blue;
+            text-align: center;
+                }
+
+.links {
+    text-align: center;
+}
+table {
+    margin: 0 auto;
+    border-collapse: collapse;
+    color: #000;
+    font-size: large;
+    border: 1px solid black;
+    grid-row: auto;
+ box-shadow: #000;
+ border-radius: 3px;
+ border: #000;
+}
+
+marquee{
+    color: red;
+    font-size: 25px;
+    font-weight: bold;
+}
